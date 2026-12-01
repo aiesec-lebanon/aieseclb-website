@@ -39,4 +39,4 @@ export const COOKIE_CATEGORIES = [
 
 // Last date the privacy page was changed
 export const PRIVACY_LAST_UPDATED = "1 December 2026";
-export const PRIVACY_CONTACT_EMAIL = "info@aieseclb.org";
+export const PRIVACY_CONTACT_EMAIL = "platforms@aieseclb.org";
