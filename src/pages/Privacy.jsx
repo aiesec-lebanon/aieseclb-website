@@ -67,7 +67,10 @@ export default function Privacy() {
           Interior and Municipalities, 5 December 2011), with its registered office at Souhmarani Building,
           First Floor, Michel Sheha Street, Al Qantari, Beirut, Lebanon.
         </p>
-        <p className={P}>Questions about this policy or your data: {EMAIL}. It reaches our Data Protection Officer.</p>
+        <p className={P}>
+          Questions or requests about this policy or your data: write to {EMAIL}, for the attention of our
+          Data Protection Officer.
+        </p>
 
         <h2 className={H2}>What we collect</h2>
         <p className={P}>
