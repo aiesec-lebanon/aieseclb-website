@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/just-me-again-down-here": "^5.3.0",
+    "@fontsource/lato": "^5.3.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

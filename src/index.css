@@ -44,7 +44,44 @@ label:focus,
   cursor: url('/cedar.png') 0 0, auto !important;
 }
 
-/* Default site font */
+/* Programme icons orbiting in "Explore our opportunities". Kept here rather than in a <style>
+   element in the page, so the Content-Security-Policy can refuse inline styles. */
+@keyframes circularOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes counterRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.orbit-container {
+  animation: circularOrbit 12s linear infinite;
+}
+
+.orbit-icon {
+  animation: counterRotate 12s linear infinite;
+}
+
+@media (min-width: 768px) {
+  .orbit-container:hover {
+    animation-play-state: paused;
+  }
+  .orbit-container:hover .orbit-icon {
+    animation-play-state: paused;
+  }
+}
+
+/* Default site font (self-hosted, imported in main.jsx: no request to Google) */
 @layer base {
   html,
   body {
